@@ -17,7 +17,7 @@ dependencies = [
     "pydantic==2.14.4",
     "pyyaml==6.0.4",
     "tomli==2.5.0",
-    "typer==0.29.2",
+    "typer==0.29.3",
 ]
 
 [project.scripts]
@@ -29,12 +29,12 @@ Repository = "https://github.com/merylldindin/sirtuin"
 
 [dependency-groups]
 dev = [
-    "commitizen==4.19.4",
+    "commitizen==4.20.1",
     "pre-commit==4.7.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "ruff==0.17.6",
-    "ty==0.0.108",
+    "ty==0.0.115",
     "types-pyyaml==6.0.12.20261122",
 ]
 
