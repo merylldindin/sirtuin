@@ -33,7 +33,7 @@ dev = [
     "pre-commit==4.7.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "ty==0.0.115",
     "types-pyyaml==6.0.12.20261206",
 ]
