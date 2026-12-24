@@ -1,0 +1,28 @@
+pyproject.toml
+  s_787903caec4731::t_e1d47e75020d66 18-21
+renovate.json
+  s_787903caec4731::t_e1d47e75020d66 63-67
+  s_787903caec4731::t_37b2343bd02d0f 62
+CLAUDE.md
+  s_787903caec4731::t_80fb643645f9e4 77
+README.md
+  s_787903caec4731::t_4ca74d5d674d91 40-49
+uv.lock
+  s_787903caec4731::t_befacdebd6d917 829-832
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "159d84a06d53b8e0f81c2e99d5b9b925c2d7ba72",
+  "prompts": {},
+  "sessions": {
+    "s_787903caec4731": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "12e385a0-9677-4d30-b107-09732d13595a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Meryll Dindin <merylldin@gmail.com>"
+    }
+  }
+}
