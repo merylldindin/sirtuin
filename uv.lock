@@ -826,10 +826,10 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "pydantic", specifier = "==2.14.4" },
-    { name = "pyyaml", specifier = "==6.0.5" },
-    { name = "tomli", specifier = "==2.5.0" },
-    { name = "typer", specifier = "==0.29.4" },
+    { name = "pydantic", specifier = ">=2.14.0,<3" },
+    { name = "pyyaml", specifier = ">=6.0.5,<7" },
+    { name = "tomli", specifier = ">=2.4.0,<3" },
+    { name = "typer", specifier = ">=0.27.3,<1" },
 ]
 
 [package.metadata.requires-dev]

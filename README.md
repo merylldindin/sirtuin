@@ -37,16 +37,16 @@ Sirtuin is a collection of AWS CLI routines that automate common deployment task
 
 ## Tech Stack
 
-| Layer                | Technology                                        |
-| -------------------- | ------------------------------------------------- |
-| Language             | [Python 3.13, 3.14 or 3.15](https://www.python.org/)    |
-| Package Manager      | [uv](https://docs.astral.sh/uv/)                  |
-| CLI Framework        | [Typer](https://typer.tiangolo.com/)              |
-| Data Validation      | [Pydantic](https://docs.pydantic.dev/)            |
-| Linting & Formatting | [Ruff](https://docs.astral.sh/ruff/)              |
-| Type Checking        | [ty](https://docs.astral.sh/ty/)                  |
-| Testing              | [Pytest](https://docs.pytest.org/)                |
-| Cloud                | [AWS CLI](https://aws.amazon.com/cli/)            |
+| Layer                | Technology                                           |
+| -------------------- | ---------------------------------------------------- |
+| Language             | [Python 3.13, 3.14 or 3.15](https://www.python.org/) |
+| Package Manager      | [uv](https://docs.astral.sh/uv/)                     |
+| CLI Framework        | [Typer](https://typer.tiangolo.com/)                 |
+| Data Validation      | [Pydantic](https://docs.pydantic.dev/)               |
+| Linting & Formatting | [Ruff](https://docs.astral.sh/ruff/)                 |
+| Type Checking        | [ty](https://docs.astral.sh/ty/)                     |
+| Testing              | [Pytest](https://docs.pytest.org/)                   |
+| Cloud                | [AWS CLI](https://aws.amazon.com/cli/)               |
 
 ## Installation
 
